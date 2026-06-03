@@ -1,0 +1,10 @@
+build/
+__pycache__/
+*.pyc
+.vs/
+*.exe
+*.obj
+*.o
+*.a
+CMakeCache.txt
+CMakeFiles/
